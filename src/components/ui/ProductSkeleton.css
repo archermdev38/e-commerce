@@ -1,0 +1,40 @@
+.product-skeleton{
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+}
+.skeleton-image{
+    width: 100%;
+    height: 150px;
+    background: #e5e7eb;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    animation: pulse 1.5s infinite;
+}
+.skeleton-text{
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+.skeleton-text.short{
+    width: 60%;
+}
+.skeleton-text.long{
+    width: 90%;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+.product-skeleton * {
+    animation: pulse 1.5s infinite ease-in-out;
+}
